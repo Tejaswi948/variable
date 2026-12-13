@@ -1,0 +1,22 @@
+#If Statement
+age = 18
+if age >= 18:
+    print("Eligible to vote")      # Eligible to vote
+
+#If-Else Statement
+num = 10
+if num % 2 == 0:
+    print("Even number")       # Even number
+else: 
+    print("Odd number")
+
+#Elif Statement
+marks = 75
+if marks >= 90:
+    print("Grade A")
+elif marks >= 70:
+    print("Grade B")        # Grade B
+elif marks >= 50:
+    print("Grade C")
+else:
+    print("Fail")
