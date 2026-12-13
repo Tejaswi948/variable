@@ -1,0 +1,9 @@
+# Creating a set
+
+fruits = {"Apple", "Banana", "Mango"}
+print("Set:", fruits)          # Set: {'Apple', 'Banana', 'Mango'}
+fruits.add("Orange")
+print("After adding:", fruits)   # After adding: {'Apple', 'Banana', 'Mango', 'Orange'}
+fruits.remove("Banana")
+print("After removing:", fruits)    # After removing: {'Apple', 'Mango', 'Orange'}
+
