@@ -1,0 +1,8 @@
+# Creating a tuple
+fruits = ("Apple", "Banana", "Mango", "Orange")
+print("Tuple:", fruits)             # Tuple: ('Apple', 'Banana', 'Mango', 'Orange')
+print("First fruit:", fruits[0])    # First fruit: Apple
+print("Length:", len(fruits))       # Length: 4
+
+
+
