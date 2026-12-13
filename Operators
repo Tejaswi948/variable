@@ -1,0 +1,63 @@
+a = 10
+b = 5
+
+# Arithmetic Operators               
+print("Addition:", a + b)          # Addition: 15
+print("Subtraction:", a - b)       # Subtraction: 5
+print("Multiplication:", a * b)    # Multiplication: 50
+print("Division:", a / b)          # Division: 2.0
+
+# Relational Operators
+print("Greater than:", a > b)    # Greater than: True
+print("Equal to:", a == b)       # Equal to: False
+
+# Assignment Operator
+a += 2
+print("Assignment:", a)         # Assignment: 12
+
+# Logical Operators
+print("Logical AND:", a > b and b > 0)     # Logical AND: True
+print("Logical OR:", a > b or b < 0)       # Logical OR: True
+
+# Identity Operators
+x = [1, 2, 3]
+y = x
+print("Identity:", x is y)         # Identity: True
+
+# Membership Operators
+print("Membership:", 2 in x)     # Membership: True
+
+# Bitwise Operators
+print("Bitwise AND:", a & b)     #Membership: True
+print("Bitwise OR:", a | b)      # Membership: True
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
