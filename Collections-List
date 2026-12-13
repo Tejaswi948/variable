@@ -1,0 +1,8 @@
+#List
+mylist = [10, 20, 30, 40, 50]
+print(mylist)        # [10, 20, 30, 40, 50]
+print(mylist[0])     # 10
+print(mylist[3])     # 40
+mylist.append(60)
+print(mylist)       # [10, 20, 30, 40, 50, 60]
+
