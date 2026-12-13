@@ -1,0 +1,9 @@
+name = "Teju"
+roll no = 25
+city = "Kakinada"
+course = "CME"
+
+print("Name:", name)            #Name="Teju"
+print("Roll Number:", roll_no) #Roll Number:358
+print("City:", city)          #City:KaKinada
+print("Course:", course)      #Course:CME
