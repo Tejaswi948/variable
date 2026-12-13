@@ -1,0 +1,14 @@
+name = "Teju"
+age = 18
+percentage = 85.5
+is_student = True
+
+print("Name:", name)               # Name: Teju
+print("Age:", age)                 # Age: 18
+print("Percentage:", percentage)  # Percentage: 85.5
+print("Is Student:", is_student)  # Is Student: True
+
+print(type(name))     # <class 'str'>
+print(type(age))       # <class 'int'>
+print(type(percentage))  # <class 'float'>
+print(type(is_student))  # <class 'bool'>
