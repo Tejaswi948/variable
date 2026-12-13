@@ -1,0 +1,10 @@
+# Creating a dictionary
+
+student = {"name": "Teju", "rollno": 101, "city": "Kakinada"}
+print("Dictionary:", student)      # Dictionary: {'name': 'Teju', 'rollno': 101, 'city': 'Kakinada'}
+student["course"] = "CME"
+print("After adding:", student)    # After adding: {'name': 'Teju', 'rollno': 101, 'city': 'Kakinada', 'course': 'CME'}
+student.pop("city")
+print("After removing:", student)    # After removing: {'name': 'Teju', 'rollno': 101, 'course': 'CME'}
+
+
